@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acceso Especial ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Consolas, monospace;
+}
+
+body{
+background:#050505;
+overflow:hidden;
+color:#00ff66;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+z-index:-2;
+}
+
+#terminal{
+width:900px;
+max-width:95%;
+max-height:90vh;
+background:#111;
+border-radius:15px;
+padding:25px;
+box-shadow:0 0 35px #00ff88;
+overflow-y:auto;
+}
+
+#texto{
+white-space:pre-line;
+font-size:18px;
+line-height:32px;
+}
+
+#mensajeFinal{
+display:none;
+text-align:center;
+color:white;
+animation:aparecer 2s;
+max-height:80vh;
+overflow-y:auto;
+padding-right:8px;
+}
+
+h1{
+font-size:34px;
+margin-bottom:18px;
+color:#ff4f8b;
+}
+
+p{
+font-size:17px;
+line-height:29px;
+max-width:760px;
+margin:auto;
+text-align:left;
+}
+
+button{
+margin-top:30px;
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:#ff4f8b;
+color:white;
+cursor:pointer;
+transition:.4s;
+}
+
+button:hover{
+transform:scale(1.1);
+background:#ff236b;
+}
+
+#corazones{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+overflow:hidden;
+}
+
+.corazon{
+position:absolute;
+color:#ff4f8b;
+font-size:25px;
+animation:subir 5s linear infinite;
+}
+
+@keyframes subir{
+0%{
+transform:translateY(100vh);
+opacity:1;
+}
+100%{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+
+@keyframes aparecer{
+from{
+opacity:0;
+transform:scale(.8);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+#terminal::-webkit-scrollbar,
+#mensajeFinal::-webkit-scrollbar{
+width:8px;
+}
+
+#terminal::-webkit-scrollbar-thumb,
+#mensajeFinal::-webkit-scrollbar-thumb{
+background:#ff4f8b;
+border-radius:20px;
+}
+
+#terminal::-webkit-scrollbar-track,
+#mensajeFinal::-webkit-scrollbar-track{
+background:#1a1a1a;
+}
+
+@media (max-width:768px){
+
+#terminal{
+padding:18px;
+max-height:92vh;
+}
+
+#texto{
+font-size:15px;
+line-height:25px;
+}
+
+h1{
+font-size:28px;
+}
+
+p{
+font-size:15px;
+line-height:25px;
+}
+
+button{
+width:100%;
+font-size:16px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<canvas id="matrix"></canvas>
+
+<div id="terminal">
+
+<div id="texto"></div>
+
+<div id="mensajeFinal">
+
+<h1>❤️ Para Ti ❤️</h1>
+
+<p>
+
+Si has llegado hasta aquí, es porque quería que supieras algo que a veces me cuesta expresar con palabras.
+
+Antes que nada, quiero pedirte perdón si en algún momento fui muy tonto o hice cosas que te hicieron sentir mal. Nunca ha sido mi intención hacerte daño, y si alguna vez me equivoqué, espero de corazón que puedas perdonarme.
+
+Me gusto cuando dijiste que había algo de mi que te gustaba y fue porque descubriste que soy muy minucioso con las cosas y es que me gusta que las cosas salgan no perfectas si no lo mas similar a algo bien, porque nada es perfecto en esta vida solo Dios, gracias por enseñarme un poco mas de Dios, por eso uno de mis planes como te dije es llevarte a la iglesia y que conocieras la catedral de Sevilla y escuchar una misa, ese es uno  de los planes conmigo y como me dijiste que aun me acuerdo "diste en el clavo".
+
+No te voy a negar cuando me dices ahora que cortaras la llamada para ir a otra como que me deja raro porque quiero que al despertar verte ahí,  como hace unos días atrás, también no te quiero negar que pensé que cortabas ahora las llamadas cuando me quedaba dormido para irte a otra, no quiero que pienses mal, pero es tan lindo despertar y verte ahí y después me hables diciendo que aun tienes sueño y dormirás un rato mas esas pequeñas cosas son tan lindas.
+
+Muy aparte de todo quiero que sepas que te quiero y te valoro mucho, tu tiempo que te das para hablarme, llamarme, aguantarme, escribirme y avisarme. Estoy muy feliz de que estés en mi vida.
+
+Desde que llegaste a mi vida, mis días son mucho más bonitos. No sé cómo lo haces, pero consigues sacarme una sonrisa incluso en los momentos más simples. Me encanta pasar tiempo contigo, hacer llamadas durante horas, hablar de cualquier cosa y, sobre todo, dormirme contigo al otro lado del teléfono. Es de esos pequeños momentos que terminan siendo los más especiales.
+
+Tengo mucha ilusión de que pronto vengas a Sevilla. No sabes las ganas que tengo de poder conocerte en persona, pasear contigo, enseñarte mis lugares favoritos y crear recuerdos que algún día podamos recordar con una sonrisa.
+
+No quiero correr las cosas, solo espero que todo siga fluyendo y que de todo esto nazca algo realmente bonito. Creo que lo mejor siempre llega cuando dos personas se conocen de verdad y disfrutan del camino.
+
+Quiero que sepas que siempre podrás contar conmigo. En los días buenos estaré para celebrar contigo, y en los difíciles también quiero ser alguien en quien puedas apoyarte. Me importa verte feliz, escucharte y acompañarte siempre que pueda.
+
+Gracias por aparecer en mi vida,  por cada conversación, por cada risa y por cada noche compartida al teléfono y cuando nos veamos obvio. Bendito dia que viste mi perfil y te hable, Ojalá esto sea solo el comienzo de algo muy bonito.
+
+Te espero con muchísimas ganas. ❤️
+✨
+
+
+</p>
+
+<button onclick="sorpresa()">
+Haz clic aquí ❤️
+</button>
+
+</div>
+
+</div>
+
+<div id="corazones"></div>
+
+<script>
+
+const lineas=[
+
+"Iniciando sistema...",
+"",
+"Buscando persona especial...",
+"",
+"██████████████████ 100%",
+"",
+"Persona encontrada ✔",
+"",
+"Analizando sonrisa...",
+"",
+"Resultado: PERFECTA ❤️",
+"",
+"Analizando personalidad...",
+"",
+"Resultado: Increíble ✨",
+"",
+"Calculando importancia...",
+"",
+"██████████████████ 100%",
+"",
+"Resultado:",
+"",
+"Eres alguien muy especial JULLS.",
+"",
+"Cargando sorpresa..."
+
+];
+
+let i=0;
+
+function escribir(){
+
+if(i<lineas.length){
+
+texto.innerHTML+=lineas[i]+"<br>";
+
+i++;
+
+setTimeout(escribir,600);
+
+}else{
+
+setTimeout(()=>{
+texto.style.display="none";
+mensajeFinal.style.display="block";
+},1200);
+
+}
+
+}
+
+escribir();
+
+function sorpresa(){
+
+alert("❤️ Gracias por llegar a mi vida JULLS❤️");
+
+for(let i=0;i<120;i++){
+
+crearCorazon();
+
+}
+
+}
+
+function crearCorazon(){
+
+let c=document.createElement("div");
+
+c.className="corazon";
+
+c.innerHTML="❤️";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.animationDuration=3+Math.random()*4+"s";
+
+c.style.fontSize=20+Math.random()*25+"px";
+
+document.getElementById("corazones").appendChild(c);
+
+setTimeout(()=>{
+
+c.remove();
+
+},7000);
+
+}
+
+
+// MATRIX
+
+const canvas=document.getElementById("matrix");
+
+const ctx=canvas.getContext("2d");
+
+canvas.width=window.innerWidth;
+
+canvas.height=window.innerHeight;
+
+const letras="01ABCDEFGHIJKLMNOPQRSTUVWXYZ❤";
+
+const tamaño=18;
+
+const columnas=canvas.width/tamaño;
+
+const gotas=[];
+
+for(let x=0;x<columnas;x++){
+
+gotas[x]=1;
+
+}
+
+function dibujar(){
+
+ctx.fillStyle="rgba(0,0,0,.06)";
+
+ctx.fillRect(0,0,canvas.width,canvas.height);
+
+ctx.fillStyle="#00ff66";
+
+ctx.font=tamaño+"px monospace";
+
+for(let i=0;i<gotas.length;i++){
+
+const text=letras[Math.floor(Math.random()*letras.length)];
+
+ctx.fillText(text,i*tamaño,gotas[i]*tamaño);
+
+if(gotas[i]*tamaño>canvas.height&&Math.random()>0.975){
+
+gotas[i]=0;
+
+}
+
+gotas[i]++;
+
+}
+
+}
+
+setInterval(dibujar,35);
+
+</script>
+
+</body>
+</html>
